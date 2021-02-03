@@ -1,5 +1,5 @@
 # 一年香 三年醇 五年陈
-![avatar](https://cdog01.alibaba-inc.com/aliwork/L1/280/666/tfsprivate/posts_img_187382_16081971167940.JPG_620x10000.jpg )
+![](https://cdog01.alibaba-inc.com/aliwork/L1/280/666/tfsprivate/posts_img_187382_16081971167940.JPG_620x10000.jpg )
 
 在阿里，一年香，三年醇，三年意味着我们成为阿里人啦！
 迎来了专属的成人礼，戴上了阿里真棒的玉坠👍
