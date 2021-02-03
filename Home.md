@@ -1,6 +1,6 @@
 # 一年香 三年醇 五年陈
+![avatar](https://cdog01.alibaba-inc.com/aliwork/L1/280/666/tfsprivate/posts_img_187382_16081971167940.JPG_620x10000.jpg )
 
-![Pandao editor.md](https://cdog01.alibaba-inc.com/aliwork/L1/280/666/tfsprivate/posts_img_187382_16081971167940.JPG_620x10000.jpg "Pandao editor.md")
 在阿里，一年香，三年醇，三年意味着我们成为阿里人啦！
 迎来了专属的成人礼，戴上了阿里真棒的玉坠👍
  三年，1095天，
@@ -56,10 +56,6 @@
 - 产品服务一定是站在客户需求价值理解只上，而不是把已有的经验和固有的产品和服务生搬硬套，这也充分验证了客户第一，给客户的产品必须是有价值的
 
 
-
-
-<iframe width="800" height="450" src="https://cloud.video.taobao.com/play/u/3705971295/p/2/e/6/t/1/291711066145.mp4" >
-</iframe>
 
 
 
